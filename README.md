@@ -2,6 +2,19 @@
 
 # MSH (Micro-Service Helper)
 
+<!-- toc -->
+
+- [Idea](#idea)
+- [Shared configuration](#shared-configuration)
+- [List of tools](#list-of-tools)
+  * [Work in progress](#work-in-progress)
+- [Claude Code Skills](#claude-code-skills)
+  * [implementing-msh](#implementing-msh)
+  * [contract-testing-ts](#contract-testing-ts)
+- [Project relations](#project-relations)
+
+<!-- tocstop -->
+
 ## Idea
 
 The idea behind MSH is a set of tools mimicking a framework in decoupling manner (Micro-Framework).
@@ -40,5 +53,29 @@ It is written to be used in Typescript/Node.js projects (and can also be used in
 - [msh-test-contractor](https://github.com/beecode-rs/msh-test-contractor) ![npm](https://img.shields.io/npm/v/@beecode/msh-test-contractor) - using contracts to achieve integration test functionality by using only unit tests
 - [msh-base-frame](https://github.com/beecode-rs/msh-base-frame) ![npm](https://img.shields.io/npm/v/@beecode/msh-base-frame) - simplify yeoman, used for setup and updating projects
 
+## Claude Code Skills
+
+MSH ships [Claude Code](https://claude.com/claude-code) skills that help you implement and test its packages.
+
+### implementing-msh
+
+The `implementing-msh` skill helps you implement features using the MSH packages (`msh-app-boot`, `msh-env`, `msh-error`, `msh-logger`, `msh-node-session`, `msh-util`, `msh-config`). Describe what you want to do and it routes you to the right package, checks your installed version against the version it knows, and writes code for your version. On a major-version mismatch it fetches the upstream README and migration notes so the code matches what you actually have installed. Install it into your project:
+
+```bash
+npx skills add beecode-rs/msh@implementing-msh
+```
+
+Once added, the skill is available in Claude Code when working in your repo, guiding package selection, version checks, and correct API usage for the packages above.
+
+### contract-testing-ts
+
+The `msh-test-contractor` package ships its own skill (`contract-testing-ts`) that helps you set up contract testing in a package and write `*.contract.yaml` files correctly. Install it from the test-contractor repo:
+
+```bash
+npx skills add beecode-rs/msh-test-contractor@contract-testing-ts
+```
+
+See the [msh-test-contractor README](packages/test-contractor/README.md#claude-code-skill) for details.
+
 ## Project relations
-[![Project Relations](https://tinyurl.com/yc4sp84w)](https://tinyurl.com/yc4sp84w)<!--![Project Relations](./resource/diagram/project-relation.puml)-->
+[![Project Relations](https://tinyurl.com/2ywn2zfg)](https://tinyurl.com/2ywn2zfg)<!--![Project Relations](./resource/diagram/project-relation.puml)-->
