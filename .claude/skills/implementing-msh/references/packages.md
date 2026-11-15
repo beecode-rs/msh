@@ -2,6 +2,13 @@
 
 Use this table to route a user request to the right MSH package(s). Match on the user's intent and the keywords they used. Many real requests touch more than one package, so read down the whole table before deciding.
 
+## Contents
+
+- [Intent to package](#intent-to-package)
+- [Keyword index](#keyword-index)
+- [Multi-package patterns](#multi-package-patterns)
+- [If nothing matches](#if-nothing-matches)
+
 ## Intent to package
 
 | The user wants to... | Primary package | Often also needs |

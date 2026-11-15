@@ -7,6 +7,21 @@ Micro-service helper: request-scoped session context (continuation-local storage
 - **Depends on**: `@beecode/msh-config`, `cls-hooked`, `express`, `fast-als`, `fastify-plugin`
 - **Module type**: ESM
 
+## Contents
+
+- [IMPORTANT: corrections to the upstream README](#important-corrections-to-the-upstream-readme)
+- [Public exports (subpath imports - there is no barrel index)](#public-exports-subpath-imports---there-is-no-barrel-index)
+- [SessionStrategy contract](#sessionstrategy-contract)
+- [NodeSessionUtil](#nodesessionutil)
+- [Holding the singleton instance (corrected)](#holding-the-singleton-instance-corrected)
+- [Express middleware](#express-middleware)
+  - [AsyncLocalStorage (preferred)](#asynclocalstorage-preferred)
+  - [FastAls](#fastals)
+  - [ClsHooked](#clshooked)
+- [Fastify middleware](#fastify-middleware)
+- [Which strategy to pick](#which-strategy-to-pick)
+- [Breaking changes](#breaking-changes)
+
 ## IMPORTANT: corrections to the upstream README
 
 The published README for this package has two stale spots. Follow this reference, not the README, for these:

@@ -7,6 +7,16 @@ Micro-service helper: errors with HTTP codes. Throw typed, HTTP-aware errors wit
 - **Depends on**: `@beecode/msh-config`, `express`
 - **Module type**: ESM
 
+## Contents
+
+- [Public exports](#public-exports)
+- [errorFactory](#errorfactory)
+- [errorHOF](#errorhof)
+- [Express middleware](#express-middleware)
+- [ErrorBaseModel](#errorbasemodel)
+- [HttpResponseCodeMapper](#httpresponsecodemapper)
+- [Breaking changes (v1 to v2)](#breaking-changes-v1-to-v2)
+
 ## Public exports
 
 From the main entry `@beecode/msh-error`:

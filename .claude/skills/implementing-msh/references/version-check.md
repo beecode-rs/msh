@@ -4,6 +4,17 @@ This is the procedure behind Step 2 and Step 3 of the SKILL.md workflow. Run it 
 
 The point of this check: the bundled package references describe a specific known version (see the table in SKILL.md). The user's project may have a different major version, and across a major boundary the API can change enough that code from the reference will not compile or will behave wrong. Catching this up front is the single most valuable thing this skill does.
 
+## Contents
+
+- [Known versions (authoritative for this skill)](#known-versions-authoritative-for-this-skill)
+- [Reference files are versioned](#reference-files-are-versioned)
+- [Step A - Find the installed version](#step-a---find-the-installed-version)
+- [Step B - Compare](#step-b---compare)
+- [Step C - Fetch upstream on a breaking boundary](#step-c---fetch-upstream-on-a-breaking-boundary)
+  - [What to do with what you find](#what-to-do-with-what-you-find)
+  - [Known breaking boundaries](#known-breaking-boundaries-already-documented-in-the-bundled-references)
+- [Honesty when fetch fails](#honesty-when-fetch-fails)
+
 ## Known versions (authoritative for this skill)
 
 | Package | Known version | Major |

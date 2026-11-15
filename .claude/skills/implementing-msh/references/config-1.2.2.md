@@ -7,6 +7,15 @@ Micro-service helper: shared configuration. Exports ESLint (flat config), Pretti
 - **Module type**: CommonJS (`"type": "commonjs"`), but the ESLint config is an `.mjs` ESM module
 - **Peer deps you usually need**: `eslint`, `prettier`, `typescript`, `typescript-eslint`, `joi`, etc. (install as needed; the package declares many as regular dependencies)
 
+## Contents
+
+- [Exports (subpath imports)](#exports-subpath-imports)
+- [Prettier config](#prettier-config)
+- [ESLint config](#eslint-config)
+- [semantic-release config](#semantic-release-config)
+- [What to do when the user asks about config](#what-to-do-when-the-user-asks-about-config)
+- [Breaking changes](#breaking-changes)
+
 ## Exports (subpath imports)
 
 | Subpath | File | Exports |

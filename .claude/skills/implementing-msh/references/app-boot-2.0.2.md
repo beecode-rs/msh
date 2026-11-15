@@ -7,6 +7,15 @@ Micro-service helper: application initializer. Compose an app from self-containe
 - **Depends on**: `@beecode/msh-config`, `@beecode/msh-logger` (defaults to a no-op logger)
 - **Module type**: ESM
 
+## Contents
+
+- [Public exports](#public-exports)
+- [Concepts](#concepts)
+- [Logging](#logging)
+- [Minimal example](#minimal-example)
+- [Ordered + parallel units](#ordered--parallel-units)
+- [Breaking changes](#breaking-changes)
+
 ## Public exports
 
 From the main entry `@beecode/msh-app-boot`:

@@ -7,6 +7,22 @@ Micro-service helper for Node.js environment variable validation and typing. Typ
 - **Depends on**: `@beecode/msh-config`, `@beecode/msh-logger`, `@beecode/msh-util`, `fast-deep-equal`, `js-base64`, `minimist`, `minimist-options`
 - **Module type**: ESM
 
+## Contents
+
+- [Public exports](#public-exports)
+- [How resolution works](#how-resolution-works)
+- [Basic example](#basic-example)
+- [Type converters](#type-converters)
+- [Handling the aggregated error](#handling-the-aggregated-error)
+- [Allowed values](#allowed-values)
+- [Standalone reads](#standalone-reads)
+- [mshEnv options](#mshenv-options)
+  - [Location strategies (subpath imports)](#location-strategies-subpath-imports)
+  - [Naming strategies (subpath imports)](#naming-strategies-subpath-imports)
+- [Logger](#logger)
+- [Immutability](#immutability)
+- [Breaking changes](#breaking-changes)
+
 ## Public exports
 
 From the main entry `@beecode/msh-env`:

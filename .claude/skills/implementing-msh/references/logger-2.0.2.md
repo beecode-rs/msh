@@ -7,6 +7,19 @@ Micro-service helper: logging abstraction using the Strategy Pattern. Decouples 
 - **Depends on**: `@beecode/msh-config`, `@beecode/msh-util`, `pino`
 - **Module type**: ESM
 
+## Contents
+
+- [Public exports](#public-exports)
+- [Log levels](#log-levels)
+- [Presets (easiest way in)](#presets-easiest-way-in)
+  - [Quick start](#quick-start)
+  - [PresetConsoleSimpleString params](#presetconsolesimplestring-params)
+- [Formatting strategies](#formatting-strategies)
+- [Transporting strategies](#transporting-strategies)
+- [Custom LoggerStrategyBase](#custom-loggerstrategybase)
+- [Child loggers (clone)](#child-loggers-clone)
+- [Breaking changes (v1 to v2)](#breaking-changes-v1-to-v2)
+
 ## Public exports
 
 From the main entry `@beecode/msh-logger`:

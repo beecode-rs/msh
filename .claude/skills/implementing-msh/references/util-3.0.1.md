@@ -7,6 +7,22 @@ Micro-service helper: shared utilities. Singletons (sync and async), memoize, ti
 - **Depends on**: `@beecode/msh-config`, `date-fns`, `date-fns-tz`, `joi`, `lodash.clonedeep`, `rxjs`
 - **Module type**: ESM
 
+## Contents
+
+- [Public exports](#public-exports-main-entry-beecodemsh-util)
+- [singletonPattern (sync)](#singletonpattern-sync)
+- [SingletonAsync (async)](#singletonasync-async)
+- [memoizeFactory](#memoizefactory)
+- [SingleThresholdPromise](#singlethresholdpromise)
+- [timeout](#timeout)
+- [TimeUtil](#timeutil)
+- [ObjectUtil](#objectutil)
+- [JoiUtil](#joiutil)
+- [stringUtil / regexUtil / typeUtil](#stringutil--regexutil--typeutil)
+- [classFactoryPattern](#classfactorypattern)
+- [expressErrorHandler (decorator)](#expresserrorhandler-decorator)
+- [Breaking changes](#breaking-changes)
+
 ## Public exports (main entry `@beecode/msh-util`)
 
 | Export | Kind | One-line |

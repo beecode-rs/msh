@@ -9,6 +9,18 @@ This skill helps implement features using the MSH (Micro-Service Helper) family 
 
 The reason this skill exists as a switch rather than one flat guide is that the packages are decoupled and versioned independently. A user's project may pin `msh-logger@1.x` while you know `2.x`, and the two have different APIs (presets vs logger-strategy classes, different log levels, different import paths). Writing code against the wrong version wastes everyone's time. So the workflow has two steps that always run together: **identify the package**, then **check the version**.
 
+## Contents
+
+- [Supported packages and known versions](#supported-packages-and-known-versions)
+- [Workflow](#workflow) - route to the package, check the version, fetch upstream on mismatch, implement
+  - [Step 1 - Route to the package(s)](#step-1---route-to-the-packages)
+  - [Step 2 - Check the installed version before writing code](#step-2---check-the-installed-version-before-writing-code)
+  - [Step 3 - On a major-version mismatch, fetch upstream changes](#step-3---on-a-major-version-mismatch-fetch-upstream-changes)
+  - [Step 4 - Read the package reference and implement](#step-4---read-the-package-reference-and-implement)
+- [Conventions to match](#conventions-to-match)
+- [When the user's request does not map to a package](#when-the-users-request-does-not-map-to-a-package)
+- [Keeping this skill current](#keeping-this-skill-current)
+
 ## Supported packages and known versions
 
 These are the versions this skill was authored against (captured from the MSH monorepo source). They are the versions you can help with directly from the bundled references, without going to the internet.
@@ -75,4 +87,4 @@ If the user is working in an MSH-based project but the task is not about an `@be
 
 ## Keeping this skill current
 
-The known versions above drift as packages release. Reference files are versioned in their names so old versions stay supported alongside new ones: when a package ships a new major (or a minor with notable API changes), add a new `references/<package>-<new-version>.md` file rather than overwriting the existing one, then add a row to the known-versions table above. When you discover a user running a newer major than any bundled file, and you fetch and learn the new API, mention to the user that the skill has no file for that version yet, so they can add one if they want the skill to stay current.
+The known versions above drift as packages release. Reference files are versioned in their names so old versions stay supported alongside new ones: when a package ships a new major (or a minor with notable API changes), add a new `references/<package>-<new-version>.md` file rather than overwriting the existing one, then add a row to the known-versions table above. When you discover a user running a newer major than any bundled file, and you fetch and learn the new API, mention to the user that the skill has no file for that version yet, so they can add one if they want the skill to stay current. When you add, rename, or remove a section in this file or in a reference file, update the Contents list at its top so the map stays accurate.
