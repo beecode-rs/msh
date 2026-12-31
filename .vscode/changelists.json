@@ -2,10 +2,7 @@
   "changelists": [
     {
       "name": "Default",
-      "files": [
-        ".vscode/changelists.json",
-        ".vscode/launch.json"
-      ]
+      "files": []
     }
   ],
   "active": "Default"
